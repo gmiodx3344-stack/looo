@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ถามใจเธอ ❤️</title>
+<style>
+body{
+  text-align:center;
+  margin-top:100px;
+  font-family:sans-serif;
+}
+button{
+  font-size:30px;
+  padding:15px 30px;
+  margin:20px;
+}
+</style>
+</head>
+<body>
+
+<h1>เธอรักเรามั้ย ❤️</h1>
+
+<button id="love">รัก</button>
+<button id="nolove">ไม่รัก</button>
+
+<script>
+let size = 30;
+
+document.getElementById("nolove").onclick = function(){
+  size += 10;
+  document.getElementById("love").style.fontSize = size+"px";
+  this.style.fontSize = Math.max(10, size-40)+"px";
+  if(this.style.fontSize==="10px"){
+    this.style.display="none";
+  }
+}
+
+document.getElementById("love").onclick = function(){
+  alert("เย้! รักเหมือนกัน ❤️🥰");
+}
+</script>
+
+</body>
+</html>
